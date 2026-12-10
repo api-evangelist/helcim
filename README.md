@@ -106,6 +106,42 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Helcim Agentic Access](https://apis.io/agentic-access/helcim/helcim-agentic-access/)
 
+#### JSON Schema (25)
+
+The data models the API reads and writes.
+
+- [ACH Batch](https://apis.io/schemas/helcim/helcim-ach-batch/)
+- [BankAccount](https://apis.io/schemas/helcim/helcim-bank-account-response/)
+- [Capture Request](https://apis.io/schemas/helcim/helcim-capture-request/)
+- [CardBatch](https://apis.io/schemas/helcim/helcim-card-batch/)
+- [Card](https://apis.io/schemas/helcim/helcim-card-response/)
+- [Terminal](https://apis.io/schemas/helcim/helcim-card-terminal/)
+- [Customer](https://apis.io/schemas/helcim/helcim-customer/)
+- [Customer Request](https://apis.io/schemas/helcim/helcim-customer-request/)
+- [Device](https://apis.io/schemas/helcim/helcim-device/)
+- [InvoiceResponse](https://apis.io/schemas/helcim/helcim-invoice-response/)
+- [InvoiceCreateRequest](https://apis.io/schemas/helcim/helcim-invoice-upsert-request/)
+- [PaymentRequest](https://apis.io/schemas/helcim/helcim-payment-request/)
+- [PaymentRequest](https://apis.io/schemas/helcim/helcim-payment-request-2/)
+- [PreauthRequest](https://apis.io/schemas/helcim/helcim-preauth-request/)
+- [RefundRequest](https://apis.io/schemas/helcim/helcim-refund-request/)
+- [Create Bank Account Request Payload](https://apis.io/schemas/helcim/helcim-req/)
+- [Update Pre-Authorized Debit Agreement](https://apis.io/schemas/helcim/helcim-req-2/)
+- [ACH Withdraw Request Payload](https://apis.io/schemas/helcim/helcim-req-3/)
+- [ACH Refund Request Payload](https://apis.io/schemas/helcim/helcim-req-4/)
+- [ACH Refund Response Payload](https://apis.io/schemas/helcim/helcim-res-5/)
+- [ACH Void Response Payload](https://apis.io/schemas/helcim/helcim-res-6/)
+- [Ach Transaction Response](https://apis.io/schemas/helcim/helcim-successful-ach-transaction-response/)
+- [Payment Response](https://apis.io/schemas/helcim/helcim-successful-payment-response/)
+- [ACH Transaction](https://apis.io/schemas/helcim/helcim-transaction-eft/)
+- [Verify Request](https://apis.io/schemas/helcim/helcim-verify-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Helcim Context](https://apis.io/jsonld/helcim/helcim-context/)
+
 #### Collections (2)
 
 Postman and Open Collection request collections.
@@ -113,11 +149,26 @@ Postman and Open Collection request collections.
 - [The Helcim API](https://apis.io/collections/helcim/open-helcim-api/)
 - [The Helcim API](https://apis.io/collections/helcim/postman-helcim-api/)
 
-#### Overlays (1)
+#### Overlays (10)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Helcim Ach Payment Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-ach-payment-api-phrasing-overlay/)
 - [Helcim Api Overlay](https://apis.io/overlays/helcim/helcim-api-overlay/)
+- [Helcim Card Batch Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-card-batch-api-phrasing-overlay/)
+- [Helcim Card Terminal Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-card-terminal-api-phrasing-overlay/)
+- [Helcim Card Transaction Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-card-transaction-api-phrasing-overlay/)
+- [Helcim Customer Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-customer-api-phrasing-overlay/)
+- [Helcim Device Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-device-api-phrasing-overlay/)
+- [Helcim General Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-general-api-phrasing-overlay/)
+- [Helcim Invoice Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-invoice-api-phrasing-overlay/)
+- [Helcim Payment Api Phrasing Overlay](https://apis.io/overlays/helcim/helcim-payment-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Helcim API Rules](https://apis.io/rules/helcim/helcim-rules/)
 
 #### Security (2)
 
@@ -152,18 +203,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 60.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 52.1 |
-| Contract governance | 18.2 |
-| Operational transparency | 77.6 |
-| Developer ergonomics | 47.7 |
-| Access clarity | 48.7 |
+| Contract quality | 53.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 81.0 |
+| Developer ergonomics | 70.4 |
+| Access clarity | 55.3 |
 
-**Agent readiness 41.3** — agent-native
+**Agent readiness 42.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -174,9 +225,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -188,8 +239,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.7** — Payments
+**Regulatory alignment 28.6** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/helcim/](https://apis.io/providers/helcim/).
 
